@@ -1,26 +1,93 @@
+<img src="./assets/header.svg" width="100%" alt="Sebastião Brayan, back-end developer from Brasília"/>
 
-# Sebastião Brayan 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebasti%C3%A3o-brayan-8a670b360/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sbrayanalves@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-## 🔹 About me
-Hello, my name is Sebastião Brayan. I'm currently studying Systems Analysis and Development, and in my free time, I work as a drawing artist. I'm seeking to improve my skills in web development with a focus on back-end, but I plan to become a Full Stack developer in the future. I've always been passionate about learning and strive every day to refine my skills.
+## About me
 
-## 🔗 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebasti%C3%A3o-brayan-8a670b360/) 
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/channels/@SBrayanAlves/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SBrayanAlves)
+- 💼 Intern at **Sicoob Executivo**, working with data, dashboards and automation
+- 🎓 Systems Analysis and Development student at **Unieuro**
+- 🛠️ I like building things that solve real problems, from a game deal finder to a room booking system
+- 🎨 Drawing artist in my free time
 
+## Tech stack
 
-## Skills in development 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009485.svg?style=for-the-badge&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
-![PL](https://img.shields.io/badge/PL%2FSQL-FFFFFF?style=for-the-badge&logo=oracle&logoColor=FF0000&labelColor=FFFFFF&color=FF0000)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Vscode](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,tailwind,java,postgres,sqlite,docker,git,linux&perline=13" alt="Python, Django, FastAPI, JavaScript, TypeScript, React, Tailwind, Java, PostgreSQL, SQLite, Docker, Git, Linux"/>
+</p>
 
-## GitHub Stats
+## Featured projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SBrayanAlves&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SBrayanAlves&layout=compact&theme=tokyonight)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ❄️ [FrostyStore](https://github.com/SBrayanAlves/FrostyStore)
+My biggest personal project: a full stack online showcase for appliance sellers, **hand-coded** while learning.
+
+`Django REST` `React` `TypeScript` `Tailwind` `JWT`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏫 [Room Booking](https://github.com/SBrayanAlves/ReservaSalas)
+Classroom booking system built for my college to replace spreadsheets. I was the only back-end developer.
+
+`Python` `Django` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🕷️ [ScrapingBot](https://github.com/SBrayanAlves/ScrapingBot)
+Catalog monitor for my family's appliance business: sends a Discord alert when new stock shows up.
+
+`Python` `SQLite` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 [GamingBot](https://github.com/SBrayanAlves/GamingBot)
+Started because a game I wanted never went on sale. Filters deals from a public API and sends me the good ones on Telegram.
+
+`Python` `SQLAlchemy` `Telegram`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 [Paper Art](https://github.com/SBrayanAlves/PapperArt)
+Desktop system for a stationery store, a college OOP project built in a team of two with AI support.
+
+`Java` `Swing` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧮 [Tuition Calculator](https://github.com/SBrayanAlves/Calculadora_Estudantil)
+Solo prototype to validate tuition discount rules for my college. I learned JavaScript from scratch to build it.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>🕹️ Where it all started</summary>
+<br>
+
+[**AntiSpace**](https://github.com/SBrayanAlves/AntiSpace-Project) was literally my first project: just a login screen. It stays here for the memories.
+
+</details>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SBrayanAlves/SBrayanAlves/output/snake-dark.svg"/>
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/SBrayanAlves/SBrayanAlves/output/snake.svg"/>
+</picture>
